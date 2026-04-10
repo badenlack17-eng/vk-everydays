@@ -176,7 +176,7 @@ export default function Home() {
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           scrolled || menuOpen
             ? "bg-cream/95 backdrop-blur-md shadow-sm"
-            : "bg-transparent"
+            : "bg-gradient-to-b from-black/50 to-transparent md:bg-transparent"
         }`}
       >
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -254,7 +254,7 @@ export default function Home() {
 
         {/* Mobile menu overlay */}
         <div
-          className={`md:hidden fixed inset-0 top-16 bg-cream z-40 flex flex-col items-center justify-center gap-8 transition-opacity duration-300 ${
+          className={`md:hidden fixed inset-0 top-0 bg-cream z-40 flex flex-col items-center justify-center gap-8 transition-opacity duration-300 pt-16 ${
             menuOpen
               ? "opacity-100 pointer-events-auto"
               : "opacity-0 pointer-events-none"
